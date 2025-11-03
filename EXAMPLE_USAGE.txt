@@ -1,0 +1,284 @@
+===============================================
+EXAMPLE USAGE & SAMPLE DATA
+Lecturer Transport Payment Management System
+===============================================
+
+SCENARIO 1: Setting Up Your System (First Time)
+------------------------------------------------
+
+Step 1: Add Lecturers
+---------------------
+Go to "Manage Lecturers" and add:
+
+Lecturer 1:
+- Name: Dr. Jane Smith
+- Contact: +254 712 345 678
+- Department: Computer Science
+
+Lecturer 2:
+- Name: Prof. John Kamau
+- Contact: john.kamau@university.edu
+- Department: Education
+
+Lecturer 3:
+- Name: Dr. Mary Wanjiku
+- Contact: +254 722 111 222
+- Department: SWASA
+
+Lecturer 4:
+- Name: Prof. Peter Ochieng
+- Contact: +254 733 444 555
+- Department: Business
+
+Step 2: Configure Default Amounts
+----------------------------------
+Go to "Settings":
+- Weekend Transport: 50.00
+- Regular Transport: 30.00
+- In-Service Transport: 40.00
+- Currency: KSH (or USD)
+
+Now you're ready to start recording payments!
+
+
+SCENARIO 2: Bulk Adding Multiple Lecturers
+-------------------------------------------
+
+In "Manage Lecturers", expand "Bulk Add Multiple Lecturers"
+
+Copy and paste this format:
+
+Dr. Jane Smith | +254 712 345 678 | Computer Science
+Prof. John Kamau | john.kamau@university.edu | Education
+Dr. Mary Wanjiku | +254 722 111 222 | SWASA
+Prof. Peter Ochieng | +254 733 444 555 | Business
+Dr. Sarah Mwangi | +254 744 666 777 | Computer Science
+Prof. David Otieno | david@university.edu | Education
+Dr. Grace Njeri | +254 755 888 999 | SWASA
+Prof. James Mutua | +254 766 000 111 | Business
+
+Click "Add All Lecturers" - Done!
+
+
+SCENARIO 3: Recording Weekend Transport
+----------------------------------------
+
+1. Click "📝 New Payment"
+2. Select "Select Existing Lecturer"
+3. Choose: Dr. Jane Smith
+   - You'll see: Department: Computer Science, Contact: +254 712 345 678
+4. Payment Date: Select date (e.g., 2024-10-27)
+5. Transport Type: Weekend
+6. Amount: 50.00 (auto-filled!)
+7. Payment Method: Cash
+8. Payment Status: Paid
+9. Notes: "Weekend workshop at main campus"
+10. Click "Submit Payment"
+
+Result: Payment ID TP001 created!
+
+
+SCENARIO 4: Recording Multiple Payments
+----------------------------------------
+
+Payment 1:
+- Lecturer: Dr. Jane Smith (Computer Science)
+- Type: Weekend, Amount: 50.00, Status: Paid
+
+Payment 2:
+- Lecturer: Prof. John Kamau (Education)
+- Type: Regular, Amount: 30.00, Status: Pending
+
+Payment 3:
+- Lecturer: Dr. Mary Wanjiku (SWASA)
+- Type: In-Service, Amount: 40.00, Status: Paid
+
+Payment 4:
+- Lecturer: Prof. Peter Ochieng (Business)
+- Type: Weekend, Amount: 50.00, Status: Approved
+
+
+SCENARIO 5: Filtering Payments by Department
+---------------------------------------------
+
+1. Click "📋 View All Payments"
+2. Click "Filter by Lecturer"
+3. Select all lecturers from Computer Science dept
+   - Dr. Jane Smith
+   - Dr. Sarah Mwangi
+4. View only Computer Science department payments
+5. See total amount for that department
+6. Download as Excel for department records
+
+
+SCENARIO 6: Viewing Individual Lecturer Report
+-----------------------------------------------
+
+1. Click "👤 Individual Reports"
+2. Select: Dr. Jane Smith
+3. You'll see:
+   - Department: Computer Science
+   - Contact: +254 712 345 678
+   - Total Payments: 5
+   - Total Amount: KSH 210.00
+   - Weekend: 3 (KSH 150.00)
+   - Regular: 2 (KSH 60.00)
+   - Paid Amount: KSH 210.00
+4. View complete payment history table
+5. Click "Download Dr. Jane Smith's Report"
+6. Excel file saved with all details
+
+
+SCENARIO 7: Tracking Pending Payments
+--------------------------------------
+
+1. Click "📋 View All Payments"
+2. Filter by Status: Select only "Pending"
+3. You'll see all unpaid transport allowances
+4. Summary shows: Paid Count vs Total
+5. To mark as paid:
+   - Scroll to "Manage Payments" section
+   - Select Payment ID (e.g., TP002)
+   - Change status to "Paid"
+   - Click "Update Status"
+
+
+SCENARIO 8: Department-Wise Statistics
+---------------------------------------
+
+1. Click "📊 Statistics"
+2. View overall metrics
+3. To see department breakdown:
+   - Go to "📋 View All Payments"
+   - Filter by lecturer (select all from one dept)
+   - View metrics at top
+   - Download as "Computer_Science_Payments.xlsx"
+
+
+SCENARIO 9: End of Month Reporting
+-----------------------------------
+
+Step 1: Overall Summary
+- Click "📊 Statistics"
+- View total amount paid
+- See top lecturers by amount
+- Check recent payments (last 10)
+
+Step 2: Department Reports
+- Click "📋 View All Payments"
+- Filter by Computer Science lecturers
+- Download as "CS_Department_October.xlsx"
+- Repeat for Education, SWASA, Business
+
+Step 3: Individual Reports
+- Click "👤 Individual Reports"
+- Generate report for each lecturer
+- Download individual Excel files
+- Submit to finance department
+
+
+SCENARIO 10: Editing Lecturer Information
+------------------------------------------
+
+1. Click "👥 Manage Lecturers"
+2. Scroll to "Edit Lecturer" section
+3. Select: Dr. Jane Smith
+4. Update contact: jane.smith@university.edu
+5. Click "Update Lecturer"
+6. Lecturer information updated!
+
+
+SAMPLE DATA STRUCTURE IN EXCEL:
+--------------------------------
+
+transport_payments.xlsx:
+------------------------
+Payment ID | Lecturer Name      | Date       | Type      | Amount | Method        | Status  | Notes
+-----------|-------------------|------------|-----------|--------|---------------|---------|------------------
+TP001      | Dr. Jane Smith    | 2024-10-20 | Weekend   | 50.00  | Cash          | Paid    | Weekend workshop
+TP002      | Prof. John Kamau  | 2024-10-21 | Regular   | 30.00  | Bank Transfer | Pending | 
+TP003      | Dr. Mary Wanjiku  | 2024-10-22 | In-Service| 40.00  | Mobile Money  | Paid    | Training session
+TP004      | Prof. Peter Ochieng| 2024-10-23 | Weekend   | 50.00  | Cash          | Approved| 
+
+lecturers.xlsx:
+---------------
+Lecturer Name       | Contact                    | Department
+--------------------|----------------------------|------------------
+Dr. Jane Smith      | +254 712 345 678          | Computer Science
+Prof. John Kamau    | john.kamau@university.edu | Education
+Dr. Mary Wanjiku    | +254 722 111 222          | SWASA
+Prof. Peter Ochieng | +254 733 444 555          | Business
+
+
+COMMON WORKFLOWS:
+-----------------
+
+Weekly Workflow:
+1. Monday: Record all weekend transport payments
+2. Tuesday-Thursday: Record regular transport
+3. Friday: Record in-service transport
+4. End of week: Update all pending to paid
+5. Download weekly Excel report
+
+Monthly Workflow:
+1. Week 1-4: Record all payments
+2. End of month: Generate individual reports
+3. Generate department summaries
+4. Create overall statistics report
+5. Submit to finance department
+6. Backup all Excel files
+
+
+REPORTING BEST PRACTICES:
+--------------------------
+
+For Finance Department:
+- Use "📊 Statistics" for overall summary
+- Download "All Payments" Excel file
+- Include payment status breakdown
+- Show pending vs paid amounts
+
+For HR Department:
+- Generate individual lecturer reports
+- Show payment history per lecturer
+- Include department information
+- Track transport usage patterns
+
+For Department Heads:
+- Filter payments by department
+- Show department-wise totals
+- Track lecturer transport costs
+- Compare with budget allocations
+
+
+TIPS FOR EFFICIENT USE:
+------------------------
+
+1. Menu Navigation:
+   - Use button menu (not dropdown)
+   - Click directly on button text
+   - Active button is highlighted
+
+2. Lecturer Management:
+   - Add all lecturers first
+   - Include accurate contact info
+   - Assign correct departments
+   - Use bulk add for speed
+
+3. Payment Recording:
+   - Select from dropdown (faster)
+   - Amount auto-fills (saves time)
+   - Use consistent status tracking
+   - Add notes for clarity
+
+4. Reporting:
+   - Generate reports regularly
+   - Backup Excel files weekly
+   - Use filters for specific queries
+   - Download before month-end
+
+5. Data Management:
+   - Keep lecturer info updated
+   - Update payment status promptly
+   - Use search for quick lookup
+   - Export data regularly

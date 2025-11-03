@@ -1,0 +1,239 @@
+===============================================
+NEW FEATURES ADDED
+KAMPALA UNIVERSITY TRANSPORT MANAGEMENT SYSTEM
+===============================================
+
+VERSION 2.0 - New Security & Reporting Features
+
+🔐 LOGIN SYSTEM (NEW!)
+----------------------
+✅ Secure authentication required to access system
+✅ Prevents unauthorized access to financial data
+✅ Default credentials: admin / admin123
+✅ User information displayed in sidebar
+✅ Easy logout functionality
+
+Benefits:
+- Only authorized users can view/edit payment data
+- Audit trail of who is using the system
+- Professional security standard
+
+How to Use:
+1. Enter username and password at login screen
+2. Click "Login" to access system
+3. Your name appears at bottom of sidebar
+4. Click "Logout" when finished
+
+See LOGIN_GUIDE.txt for complete details.
+
+
+📄 PDF REPORTS (NEW!)
+---------------------
+✅ Generate professional PDF reports
+✅ University-branded header and formatting
+✅ Preview before downloading
+✅ Ready for printing or email sharing
+
+PDF Report Includes:
+- Kampala University header
+- Masaka Campus branding
+- Lecturer name and details
+- Department and contact information
+- Summary statistics table:
+  * Total payments
+  * Total amount
+  * Paid amount
+  * Pending amount
+- Complete payment details table:
+  * Date, Type, Amount, Method, Status
+- Professional formatting with colors
+- Footer with system information
+
+How to Use:
+1. Go to "Individual Reports"
+2. Select a lecturer
+3. Click "Preview PDF" to see what it contains
+4. Click "Download PDF" to get the file
+5. PDF is ready for printing or emailing!
+
+Comparison with Excel:
+- Excel: Good for data analysis and editing
+- PDF: Perfect for official reports and sharing
+
+
+📥 IMPROVED DOWNLOAD OPTIONS
+----------------------------
+Individual Reports now offers THREE options:
+
+1. Download Excel
+   - Spreadsheet format
+   - Can edit and analyze
+   - Good for calculations
+
+2. Download PDF (NEW!)
+   - Professional report format
+   - Can't be edited (secure)
+   - Ready for printing
+
+3. Preview PDF (NEW!)
+   - See report contents before downloading
+   - Check what will be included
+   - No download needed to review
+
+
+🎨 EXISTING FEATURES (IMPROVED)
+-------------------------------
+✅ Compact spacing and uniform sizing
+✅ Button-style menu (not dropdown)
+✅ Lecturer management with details
+✅ Four departments supported
+✅ Quick Stats in sidebar
+✅ Individual and bulk lecturer import
+✅ Payment tracking and status management
+✅ Statistics and charts
+✅ Configurable default amounts
+
+
+📊 TYPICAL WORKFLOW WITH NEW FEATURES
+-------------------------------------
+
+DAILY USE:
+1. Login with your credentials
+2. Record transport payments
+3. Update payment status
+4. Logout when done
+
+WEEKLY REPORTING:
+1. Login
+2. Go to Individual Reports
+3. Select lecturer
+4. Preview PDF to verify information
+5. Download PDF for records
+6. Email PDF to finance department
+7. Logout
+
+MONTHLY AUDIT:
+1. Login
+2. Generate PDF reports for all lecturers
+3. Download Excel for analysis
+4. Compare PDF reports with bank records
+5. Print PDF reports for filing
+6. Logout
+
+
+🔒 SECURITY IMPROVEMENTS
+------------------------
+✅ Password-protected access
+✅ Hashed password storage (SHA-256)
+✅ User authentication system
+✅ Session management
+✅ Secure logout functionality
+✅ Local data storage (no cloud)
+
+
+📝 FILES CREATED
+----------------
+NEW files:
+- users.xlsx - User accounts (hashed passwords)
+- LOGIN_GUIDE.txt - Login instructions
+- NEW_FEATURES.txt - This file
+
+UPDATED files:
+- transport_manager.py - Main application with new features
+- requirements.txt - Added reportlab and pillow for PDF
+- README.md - Updated documentation
+
+
+⚙️ INSTALLATION NOTES
+---------------------
+NEW PACKAGES REQUIRED:
+You MUST install new packages:
+
+```
+pip install -r requirements.txt
+```
+
+This installs:
+- reportlab (for PDF generation)
+- pillow (for image support in PDFs)
+
+Without these, the PDF features won't work!
+
+
+🚀 GETTING STARTED
+------------------
+1. Install new packages:
+   pip install -r requirements.txt
+
+2. Run the application:
+   streamlit run transport_manager.py
+
+3. Login with default credentials:
+   Username: admin
+   Password: admin123
+
+4. Try the PDF feature:
+   - Go to Individual Reports
+   - Select a lecturer
+   - Click "Preview PDF"
+   - Click "Download PDF"
+
+5. IMPORTANT: Change your password!
+   (See LOGIN_GUIDE.txt for instructions)
+
+
+💡 TIPS FOR USING NEW FEATURES
+------------------------------
+1. Use PDF reports for:
+   ✓ Sharing with finance department
+   ✓ Printing for physical records
+   ✓ Email to management
+   ✓ Official documentation
+   ✓ Audit trails
+
+2. Use Excel reports for:
+   ✓ Data analysis
+   ✓ Further calculations
+   ✓ Importing to other systems
+   ✓ Creating charts
+   ✓ Backup and archival
+
+3. Security best practices:
+   ✓ Change default password immediately
+   ✓ Use strong passwords
+   ✓ Don't share login credentials
+   ✓ Always logout when finished
+   ✓ Backup users.xlsx regularly
+
+
+🆘 TROUBLESHOOTING
+------------------
+Problem: "Module 'reportlab' not found"
+Solution: Run: pip install -r requirements.txt
+
+Problem: Can't login with admin/admin123
+Solution: Delete users.xlsx and restart app
+
+Problem: PDF download not working
+Solution: Check if reportlab is installed correctly
+
+Problem: PDF looks wrong
+Solution: Re-download, might be corrupted
+
+Problem: Preview not showing
+Solution: Click "Preview PDF" button, wait for info box
+
+
+📞 SUPPORT
+----------
+For questions about:
+- Login system: See LOGIN_GUIDE.txt
+- PDF reports: See above instructions
+- General use: See README.md
+- Quick start: See QUICK_START.txt
+
+
+===============================================
+Enjoy the new features!
+===============================================
+

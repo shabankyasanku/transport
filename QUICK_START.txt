@@ -1,0 +1,136 @@
+===============================================
+KAMPALA UNIVERSITY TRANSPORT MANAGEMENT SYSTEM
+MASAKA CAMPUS
+Quick Start Guide
+===============================================
+
+FIRST TIME SETUP (One-time only):
+----------------------------------
+1. Open Command Prompt or PowerShell
+2. Navigate to transport folder: cd C:\Users\k\transport
+3. Type: pip install -r requirements.txt
+4. Wait for installation to complete
+
+HOW TO RUN THE APPLICATION:
+---------------------------
+Option 1 (Easy):
+   - Double-click on "RUN_APP.bat"
+
+Option 2 (Command Line):
+   - Open Command Prompt
+   - cd C:\Users\k\transport
+   - Type: streamlit run transport_manager.py
+
+The application will open in your web browser automatically!
+
+GETTING STARTED - FIRST TIME USE:
+----------------------------------
+Step 1: ADD LECTURERS
+   - Click "👥 Manage Lecturers" button
+   - Fill in: Name, Contact, Department
+   - Click "Add Lecturer"
+   - Repeat for all your lecturers
+   
+   OR use Bulk Add:
+   - Enter multiple lecturers (one per line)
+   - Format: Name | Contact | Department
+   - Example: Dr. Smith | +254 712 345 678 | Computer Science
+
+Step 2: CONFIGURE SETTINGS
+   - Click "⚙️ Settings" button
+   - Set default amounts:
+     * Weekend Transport: e.g., 50.00
+     * Regular Transport: e.g., 30.00
+     * In-Service Transport: e.g., 40.00
+   - Set your currency (USD, KSH, EUR, etc.)
+   - Click "Save Settings"
+
+Step 3: RECORD PAYMENTS
+   - Click "📝 New Payment" button
+   - Select lecturer from dropdown
+   - Choose transport type
+   - Amount auto-fills
+   - Select payment method and status
+   - Click "Submit Payment"
+
+MENU BUTTONS:
+-------------
+📝 New Payment - Record new transport payment
+📋 View All Payments - See all payments with filters
+👤 Individual Reports - View lecturer-specific reports
+📊 Statistics - See charts and summaries
+👥 Manage Lecturers - Add/Edit/Delete lecturer details
+⚙️ Settings - Configure default amounts and currency
+
+DEPARTMENTS:
+------------
+- Computer Science
+- Education
+- SWASA
+- Business
+
+KEY FEATURES:
+-------------
+✓ Save lecturer details (Name, Contact, Department)
+✓ Select lecturers from dropdown (no retyping!)
+✓ Auto-fill payment amounts
+✓ Track payment status (Pending/Paid/Approved)
+✓ Filter by department, lecturer, or status
+✓ Generate individual lecturer reports
+✓ Download everything as Excel files
+✓ View statistics and charts
+
+YOUR DATA FILES:
+----------------
+All saved in: C:\Users\k\transport\
+
+- transport_payments.xlsx (all payment records)
+- lecturers.xlsx (lecturer details)
+- transport_settings.xlsx (your settings)
+
+These files can be opened in Excel anytime!
+IMPORTANT: Backup these files regularly!
+
+QUICK WORKFLOW:
+---------------
+Daily Use:
+1. Click "📝 New Payment"
+2. Select lecturer from dropdown
+3. Select transport type (amount auto-fills)
+4. Select payment method
+5. Click "Submit Payment"
+6. Done!
+
+Weekly Review:
+1. Click "📋 View All Payments"
+2. Filter by "Pending" status
+3. Update payments to "Paid"
+4. Download Excel report
+
+Monthly Reports:
+1. Click "👤 Individual Reports"
+2. Select each lecturer
+3. Download their individual report
+4. Or click "📊 Statistics" for overall summary
+
+TIPS:
+-----
+• Add ALL lecturers first for fastest data entry
+• Use bulk add to import multiple lecturers quickly
+• Filter by department to manage each dept separately
+• Update payment status to track pending payments
+• Download backups regularly
+• Contact info shown when selecting lecturers
+
+TROUBLESHOOTING:
+----------------
+If you get an error:
+1. Make sure you ran: pip install -r requirements.txt
+2. Close any Excel files you have open
+3. Make sure you're in the transport folder
+4. Refresh the browser page (F5)
+
+NEED HELP?
+----------
+Read the full README.md file for detailed instructions
+Check error messages in the command prompt window

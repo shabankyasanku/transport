@@ -1,0 +1,110 @@
+===============================================
+LOGIN SYSTEM GUIDE
+KAMPALA UNIVERSITY TRANSPORT MANAGEMENT SYSTEM
+MASAKA CAMPUS
+===============================================
+
+SECURITY FEATURE:
+-----------------
+The system now requires login to access.
+This prevents unauthorized access to financial data.
+
+DEFAULT LOGIN CREDENTIALS:
+--------------------------
+Username: admin
+Password: admin123
+
+⚠️ IMPORTANT: Change the default password after first login!
+
+HOW TO LOGIN:
+-------------
+1. Open the application
+2. You will see the login screen
+3. Enter your username
+4. Enter your password
+5. Click "Login" button
+6. You will be logged in and see the main system
+
+LOGOUT:
+-------
+1. Scroll to the bottom of the sidebar (left side)
+2. You will see your name and role
+3. Click "🚪 Logout" button
+4. You will be logged out and returned to login screen
+
+USER INFORMATION DISPLAYED:
+---------------------------
+In the sidebar, you will see:
+- 👤 Your full name
+- Role: Your role (Admin/User)
+- 🚪 Logout button
+
+ADDING NEW USERS:
+-----------------
+To add new users, you need to:
+1. Open the users.xlsx file
+2. Add new row with:
+   - Username
+   - Password (hashed - use the add_user function)
+   - Full Name
+   - Role (Admin or User)
+
+OR
+
+Contact system administrator to add new users
+
+PASSWORD SECURITY:
+------------------
+- Passwords are hashed using SHA-256
+- Original passwords are never stored
+- Secure authentication system
+
+FORGOTTEN PASSWORD:
+-------------------
+If you forget your password:
+1. Contact system administrator
+2. They can reset it in the users.xlsx file
+3. OR delete users.xlsx file to reset to default admin account
+   (WARNING: This removes all user accounts)
+
+RECOMMENDED PRACTICES:
+----------------------
+✓ Change default password immediately
+✓ Use strong passwords (mix of letters, numbers, symbols)
+✓ Don't share your login credentials
+✓ Logout when finished using the system
+✓ Create separate accounts for each user
+✓ Regularly backup users.xlsx file
+
+ROLES:
+------
+Admin: Full access to all features
+User: Standard access (same as admin in current version)
+
+Future versions may have different permissions for roles.
+
+DATA SECURITY:
+--------------
+✓ All data stored locally on your computer
+✓ No internet connection required
+✓ Passwords are encrypted
+✓ Only authorized users can access the system
+
+TROUBLESHOOTING:
+----------------
+Problem: Can't login with admin/admin123
+Solution: Check if users.xlsx exists. If not, restart the app
+          to create default admin account.
+
+Problem: Forgot password
+Solution: Contact administrator or delete users.xlsx to reset.
+
+Problem: Login button not working
+Solution: Make sure you entered both username and password.
+
+Problem: Getting logged out automatically
+Solution: This is normal when you restart the application.
+          Login again to continue.
+
+===============================================
+
